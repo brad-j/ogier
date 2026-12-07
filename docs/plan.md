@@ -1,13 +1,9 @@
 # Plan
 
 ## Now
-### mac-run: First real installs at the Mac
-Kind: step
-Run `ogier install mac` and `ogier install ios` from needletail at the Mac, with the phone on a cable, and `ogier doctor` there. Nothing Mac-only has run yet: `devicectl`'s JSON fields, `ditto`, `cargo metadata`'s target directory and the Xcode fixes against a real `tauri ios init` project are all untested. Fix what breaks here before any app switches over.
-
 ## Next
 ### adopt-apps: Switch the apps to ogier
-Kind: step · Needs: mac-run
+Kind: step
 needletail, Verin, damodred and the two toteroad spikes: add the dependency and scripts from the README, set `ogier` options (needletail and Verin `ios.push`, Verin `ios.debug` unless release works for it, offline-map `ios.before: "sh scripts/fetch-assets.sh"`), move Verin's team id from `ios-team` into `tauri.conf.json`, and delete the copied scripts. damodred keeps its own doctor for Claude Code and the Pi lockstep, calling `ogier doctor` first.
 
 ### check-command: ogier check, for drift from the conventions
@@ -26,6 +22,10 @@ needletail requires Node 24.23 and downloads it through `devEngines`; Verin and 
 ## Later
 
 ## Done
+### mac-run: First real installs at the Mac
+Kind: step · Done: 2026-12-07
+Brad ran `ogier doctor`, `install mac` and `install ios` from needletail at the Mac, and all three worked.
+
 ### publish: Push ogier to a private GitHub repo?
 Kind: question · Done: 2026-12-07
 Yes: private `brad-j/ogier`, pinned by commit in each app (`github:brad-j/ogier#<sha>`), listed in tar-valon's `repos/tools.md`.
