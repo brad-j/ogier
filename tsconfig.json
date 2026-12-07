@@ -1,0 +1,20 @@
+{
+	"compilerOptions": {
+		"allowJs": true,
+		"checkJs": true,
+		"noEmit": true,
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"module": "nodenext",
+		"target": "es2023",
+		"types": [
+			"node"
+		],
+		"skipLibCheck": true
+	},
+	"include": [
+		"bin",
+		"src",
+		"test"
+	]
+}
