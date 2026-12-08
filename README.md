@@ -50,7 +50,7 @@ In the app's `package.json` (the one beside `src-tauri`, with `@tauri-apps/cli` 
 }
 ```
 
-Then `pnpm run install:mac` or `pnpm run install:ios`.
+Then `pnpm run install:mac` or `pnpm run install:ios`. Keep the `run` for `doctor`: plain `pnpm doctor` is pnpm's own check, not the script.
 
 ### Settings
 
