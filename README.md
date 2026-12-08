@@ -73,11 +73,11 @@ Only the parts that don't need a Mac are tested here (phone picking, team id loo
 
 ## Where the behavior came from
 
-Merged from needletail's `install-mac.sh`, `ios.sh` and `install-ios.sh`, Verin's `install.sh` and `ios.sh`, and damodred's `doctor.sh`. Where they differed:
+Merged from needletail's `install-mac.sh`, `ios.sh` and `install-ios.sh` and Verin's `install.sh` and `ios.sh`. Where they differed:
 
 - Phone before build, team id format check, and an error on two phones: from Verin. Cable first, and `--terminate-existing` on launch: from needletail.
 - Release archive by default (needletail); Verin's debug build is `ios.debug`.
 - The Xcode PATH and sandboxing fixes: from needletail. Verin never needed them, and they're harmless there.
 - `ditto` instead of `cp -R` to install the .app, since it keeps the bundle's extended attributes and signature intact.
 - The .app path comes from `cargo metadata`, so a Cargo workspace or `CARGO_TARGET_DIR` doesn't break it.
-- App-specific doctor checks (damodred's Claude Code login, Pi lockstep) stay in the app.
+- App-specific doctor checks (a Claude Code login, a Pi lockstep) stay in the app.

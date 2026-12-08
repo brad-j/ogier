@@ -4,7 +4,7 @@
 ## Next
 ### adopt-apps: Switch the apps to ogier
 Kind: step
-damodred and the two toteroad spikes: add the dependency and scripts from the README, set `ogier` options (offline-map `ios.before: "sh scripts/fetch-assets.sh"`), and delete the copied scripts. damodred keeps its own doctor for Claude Code and the Pi lockstep, calling `ogier doctor` first.
+The two toteroad spikes: add the dependency and scripts from the README, set `ogier` options (offline-map `ios.before: "sh scripts/fetch-assets.sh"`), and delete the copied scripts.
 
 Verin is done (verin `f80548e`, pinned at `a9a6bf4`): `ios.push` and `ios.debug`, team id `8J5BGPM5P2` in `tauri.conf.json` (taken from needletail; Verin's `ios-team` file is on the Mac only). At the Mac, the private Git dependency installed and `pnpm run install:mac` worked (Brad, 2026-12-07). Still to run there: `pnpm run install:ios`, which also shows whether the team id is right.
 
@@ -25,7 +25,7 @@ On egwene `ogier doctor` in Verin fails on webkit2gtk, though Verin builds only 
 ## Questions
 ### node-floor: One Node floor for every app?
 Kind: question
-needletail requires Node 24.23 and downloads it through `devEngines`; Verin and damodred require 22.18. ogier itself runs on 22.18. The proposal is 24 everywhere, with `devEngines`.
+needletail requires Node 24.23 and downloads it through `devEngines`; Verin requires 22.18. ogier itself runs on 22.18. The proposal is 24 everywhere, with `devEngines`.
 
 ## Later
 
