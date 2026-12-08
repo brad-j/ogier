@@ -4,9 +4,11 @@
 ## Next
 ### adopt-apps: Switch the apps to ogier
 Kind: step
-needletail, damodred and the two toteroad spikes: add the dependency and scripts from the README, set `ogier` options (needletail `ios.push`, offline-map `ios.before: "sh scripts/fetch-assets.sh"`), and delete the copied scripts. damodred keeps its own doctor for Claude Code and the Pi lockstep, calling `ogier doctor` first.
+damodred and the two toteroad spikes: add the dependency and scripts from the README, set `ogier` options (offline-map `ios.before: "sh scripts/fetch-assets.sh"`), and delete the copied scripts. damodred keeps its own doctor for Claude Code and the Pi lockstep, calling `ogier doctor` first.
 
 Verin is done (verin `f80548e`, pinned at `a9a6bf4`): `ios.push` and `ios.debug`, team id `8J5BGPM5P2` in `tauri.conf.json` (taken from needletail; Verin's `ios-team` file is on the Mac only). At the Mac, the private Git dependency installed and `pnpm run install:mac` worked (Brad, 2026-12-07). Still to run there: `pnpm run install:ios`, which also shows whether the team id is right.
+
+needletail is done (needletail, pinned at `a9a6bf4`): `ios.push`; its team id was already in `tauri.conf.json`. Still to run at the Mac: `pnpm run install:mac` and `pnpm run install:ios`.
 
 ### check-command: ogier check, for drift from the conventions
 Kind: step
