@@ -1,0 +1,6 @@
+#!/bin/sh
+# perrin runs this before landing a branch on main.
+# It exits nonzero if any of the repo's checks fail.
+set -eu
+cd "$(dirname "$0")/.."
+pnpm check
